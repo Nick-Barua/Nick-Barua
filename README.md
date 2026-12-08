@@ -440,8 +440,8 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 
 | Role | Organisation |
 | --- | --- |
+| **Founder & CEO** | [Vayriq Inc.](https://vayriq.com/) |
 | **Chairman & CEO** | [AN Holdings Co.](https://anholdings.co/) |
-| **Director** | [New Space Intelligence Inc.](https://newspaceint.com/) |
 | **Executive Chairman** | [Hucha Co., Ltd](https://www.hucha.co.jp/) |
 
 ### 🎓 Academic Appointments
@@ -450,7 +450,7 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 | --- | --- |
 | **Visiting Professor** | Shiga University of Medical Science — Department of Legal Medicine |
 | **Visiting Professor** | Kobe Gakuin University — Department of Social Studies of Disaster Management |
-| **Visiting Professor** | University of Science and Technology, Chittagong |
+
 
 ---
 
@@ -510,6 +510,7 @@ For research, technical, or professional enquiries, please connect with me throu
 | 🔬 **ResearchGate** | [Nick Barua](https://www.researchgate.net/profile/Nick-Barua) |
 | 🗾 **researchmap Japan** | [nickbarua](https://researchmap.jp/nickbarua) |
 | 💼 **LinkedIn** | [nickbarua](https://www.linkedin.com/in/nickbarua) |
+| 🏢 **VAYRIQ Inc** | [variq.com](https://vayriq.com/) |
 | 🏢 **AN Holdings** | [anholdings.co](https://anholdings.co/) |
 
 ---
