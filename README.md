@@ -2,7 +2,7 @@
 
 # Dr. Nick Barua | ニック・バルア
 
-### Physicist · Researcher · Technology Executive
+### Founder & CEO, VAYRIQ · Chairman & CEO, AN Holdings Co. · Visiting Professor
 
 **Safety-Critical AI · Automotive Safety · Forensic Biomechanics · EV Battery Intelligence · Functional Safety**
 
@@ -24,6 +24,7 @@
 [![SSRN](https://img.shields.io/badge/SSRN-5116230-1F3A5F?style=flat-square)](https://ssrn.com/author=5116230)
 [![Dimensions](https://img.shields.io/badge/Dimensions-ur.015431605344.24-00ADEF?style=flat-square)](https://app.dimensions.ai/details/entities/publication/author/ur.015431605344.24)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nickbarua-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nickbarua)
+[![VAYRIQ](https://img.shields.io/badge/VAYRIQ-vayriq.com-111827?style=flat-square)](https://vayriq.com/)
 
 <br>
 
@@ -178,7 +179,6 @@ The work focuses not only on predictive performance, but also on **lead-time-dep
 | 🔗 **Article**   | [https://doi.org/10.1038/s41598-026-69747-1](https://doi.org/10.1038/s41598-026-69747-1) |
 
 ---
----
 
 ## 🌟 Featured Research
 
@@ -244,9 +244,9 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 
 | **Metric** | **Current Profile** |
 | --- | --- |
-| 🟢 **Published peer-reviewed journal articles** | **12** |
-| ✍️ **First- or sole-authored journal articles** | **9** |
-| 🔒 **Japanese patent applications** | **1** |
+| 🟢 **Published peer-reviewed journal articles** | **13** |
+| ✍️ **First- or sole-authored journal articles** | **10** |
+| 🔒 **Patent filings** | **1 Japanese Application · 1 PCT International Application** |
 | 🚗 **Primary research domain** | Safety-Critical Mobility Systems |
 | 🔋 **Growing research stream** | EV Battery Intelligence & SoH Reliability |
 | 🛩️ **UAV safety research** | BVLOS Operations · Runtime Assurance · Risk-Adaptive Autonomy |
@@ -314,6 +314,7 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 
 | Year | Publication | Journal | Research Area | Role |
 | --- | --- | --- | --- | --- |
+| **2026** | [**The Current State of Non-Upright Pedestrian Protection: Fusing Multi-Modal Perception, ISO 26262/SOTIF Standards, and Kinematic Forensics**](INSERT_JRAS_LINK_HERE) | *Journal of Robotics, Automation and Smart Systems (JRAS)* 1(1) | Non-Upright Pedestrian Safety · ISO 26262/SOTIF · Forensic Biomechanics | **First & Corresponding Author** |
 |  **2026** | [**A unified rail-intrusion safety framework for contact avoidance: Integrating exposure control, detection timing, and braking feasibility**](https://doi.org/10.1080/15389588.2026.2752024) | *Traffic Injury Prevention* | Railway Safety · Exposure Control · Detection Timing · Braking Feasibility | **First & Corresponding Author** |
 | **2026** | [**ASSURE-BVLOS: runtime assurance for risk-adaptive space–air–ground unmanned aircraft operations**](https://doi.org/10.1007/s42401-026-00565-z) | *Aerospace Systems* | UAV Safety · Runtime Assurance · Adaptive Autonomy | **Sole Author** |
 | **2026** | [**NUp-REPORT 1.0: A Proposed Reporting and Benchmarking Framework for Non-Upright Pedestrian Detection and Pre-Crash Safety Evaluation**](https://doi.org/10.3390/s26185710) | *Sensors* 26(18), 5710 | Non-Upright Pedestrian Safety · Benchmarking · Pre-Crash Safety | **First & Corresponding Author** |
@@ -440,7 +441,7 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 
 | Role | Organisation |
 | --- | --- |
-| **Founder & CEO** | [Vayriq Inc.](https://vayriq.com/) |
+| **Founder & CEO** | [VAYRIQ Inc.](https://vayriq.com/) |
 | **Chairman & CEO** | [AN Holdings Co.](https://anholdings.co/) |
 | **Executive Chairman** | [Hucha Co., Ltd](https://www.hucha.co.jp/) |
 
@@ -451,10 +452,14 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 | **Visiting Professor** | Shiga University of Medical Science — Department of Legal Medicine |
 | **Visiting Professor** | Kobe Gakuin University — Department of Social Studies of Disaster Management |
 
-
 ---
 
-## 🏆 Awards & Recognition
+<details>
+<summary><strong>🏆 Selected Awards &amp; Media Coverage</strong></summary>
+
+<br>
+
+### Awards & Recognition
 
 | Year | Award / Recognition | Source |
 | --- | --- | --- |
@@ -463,12 +468,12 @@ The work combines multimodal sensing, AI-based detection, simulation, and injury
 | **2023** | [Automation Innovation Leader of the Year (Japan)](https://apacinsider.digital/winners/nick-barua-2/) | APAC Insider |
 | **2022** | [Most Innovative Executive / CEO of the Year — Japan](https://apacinsider.digital/winners/nick-barua/) | APAC Insider |
 
-## 📰 Media Coverage
+### Media Coverage
 
 | Year | Article | Publication |
 | --- | --- | --- |
 | **2025** | [Forging a Global Future: Nick Barua's Remake of Japan's Tech Landscape](https://ceotimes.com/forging-a-global-future-nick-baruas-remake-of-japans-tech-landscape/) | CEO Times |
-| **2025** | [From the Stars to the Boardrooms: Dr. Nick Barua's Meteoric Rise in the Executive Leadership](https://web.archive.org/web/20250614164332/http://forbesae.com/From-the-Stars-to-the-Boardrooms-Dr-Nick-Baruas-Meteoric-Rise-in-the-Executive-Leadership.html) |Forbes Arabia |
+| **2025** | [From the Stars to the Boardrooms: Dr. Nick Barua's Meteoric Rise in the Executive Leadership](https://web.archive.org/web/20250614164332/http://forbesae.com/From-the-Stars-to-the-Boardrooms-Dr-Nick-Baruas-Meteoric-Rise-in-the-Executive-Leadership.html) | Forbes Arabia |
 | **2025** | [The Physicist's Gambit: How a Former NASA Scientist is Reshaping Japan's Tech Frontier](https://usanews.com/newsroom/the-physicist-s-gambit-how-a-former-nasa-scientist-is-reshaping-japan-s-tech-frontier) | USA News |
 | **2024** | [Dr. Nick Barua: Multi-Faceted Career of Yale Physicist to Japan's Business Icon](https://timeiconic.com/dr-nick-barua-multi-faceted-career-of-yale-physicist-to-japans-business-icon/) | Time Iconic |
 
@@ -504,14 +509,14 @@ For research, technical, or professional enquiries, please connect with me throu
 | Platform | Profile |
 | --- | --- |
 | 🟢 **ORCID** | [0000-0003-4641-0112](https://orcid.org/0000-0003-4641-0112) |
-| 🟠 **Scopus** | [Author ID 59245027800](https://www.scopus.com/pages/authors/59245027800) |
+| 🟠 **Scopus** | [Author ID 59245027800](https://www.scopus.com/authid/detail.uri?authorId=59245027800) |
 | 🔵 **ISNI** | [0000 0005 3020 7165](https://isni.org/isni/0000000530207165) |
 | 🎓 **Google Scholar** | [Nick Barua](https://scholar.google.com/citations?user=hbQtWFwAAAAJ) |
 | 🔬 **ResearchGate** | [Nick Barua](https://www.researchgate.net/profile/Nick-Barua) |
-| 🗾 **researchmap Japan** | [nickbarua](https://researchmap.jp/nickbarua) |
+| 🗾 **researchmap Japan** | [Nick-Barua](https://researchmap.jp/Nick-Barua) |
 | 💼 **LinkedIn** | [nickbarua](https://www.linkedin.com/in/nickbarua) |
-| 🏢 **VAYRIQ Inc** | [variq.com](https://vayriq.com/) |
-| 🏢 **AN Holdings** | [anholdings.co](https://anholdings.co/) |
+| 🏢 **VAYRIQ Inc.** | [vayriq.com](https://vayriq.com/) |
+| 🏢 **AN Holdings Co.** | [anholdings.co](https://anholdings.co/) |
 
 ---
 
